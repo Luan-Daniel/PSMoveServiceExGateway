@@ -385,7 +385,7 @@ static void on_cl_handle_closed(uv_handle_t *h)
 int psgw_client_create(uv_loop_t *loop, const psgw_client_config *cfg, psgw_client **out)
 {
     psgw_client *c;
-    struct sockaddr_storage listen_addr, bound;
+    struct sockaddr_storage listen_addr, bound = { 0 };
     int namelen = (int)sizeof(bound);
     char a[PSGW_ADDRSTR_LEN];
     int r;

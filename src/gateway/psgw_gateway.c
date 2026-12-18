@@ -468,7 +468,7 @@ static void on_gw_handle_closed(uv_handle_t *h)
 int psgw_gateway_create(uv_loop_t *loop, const psgw_gateway_config *cfg, psgw_gateway **out)
 {
     psgw_gateway *gw;
-    struct sockaddr_storage listen_addr, bound;
+    struct sockaddr_storage listen_addr, bound = { 0 };
     int namelen = (int)sizeof(bound);
     char a[PSGW_ADDRSTR_LEN], b[PSGW_ADDRSTR_LEN];
     int r;

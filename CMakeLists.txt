@@ -28,7 +28,7 @@ else()
 endif()
 
 if(MSVC)
-    set(PSGW_WARNINGS /W4 /wd4996)
+    set(PSGW_WARNINGS /W4 /wd4996 /wd4100)
 else()
     set(PSGW_WARNINGS -Wall -Wextra -Wpedantic -Wno-unused-parameter)
 endif()

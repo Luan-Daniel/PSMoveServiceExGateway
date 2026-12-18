@@ -320,7 +320,7 @@ typedef struct {
 static void run_scenario(const char *name, const scenario *sc)
 {
     uv_loop_t loop;
-    fake_psms psms;
+    fake_psms psms = { 0 };
     psgw_gateway *gw = NULL;
     psgw_client *cl = NULL;
     psgw_gateway_config gcfg;
