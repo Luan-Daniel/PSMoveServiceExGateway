@@ -1,0 +1,4 @@
+#ifndef PSGW_VERSION_H
+#define PSGW_VERSION_H
+#define PSGW_VERSION_STRING "@PROJECT_VERSION@"
+#endif

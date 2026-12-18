@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "psmoveserviceex-gateway",
+  "version-semver": "0.1.0",
+  "description": "Gateway and client that let PSMoveServiceEx serve VR hosts over the network",
+  "license": "MIT",
+  "dependencies": [
+    "libuv"
+  ],
+  "builtin-baseline": "2f5a750a236d056eac8007ccf8a4bf30b016e80c"
+}
